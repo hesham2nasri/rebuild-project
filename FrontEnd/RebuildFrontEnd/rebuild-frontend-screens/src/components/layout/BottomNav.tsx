@@ -1,0 +1,3 @@
+import{Home,PlusCircle,List,HeartHandshake,Headphones}from'lucide-react';import{NavLink}from'react-router-dom';
+const items=[['/','الرئيسية',Home],['/my-reports','بلاغاتي',List],['/add-report','إضافة',PlusCircle],['/donations','الأهمية',HeartHandshake],['/tickets','المساعدة',Headphones]] as const;
+export default function BottomNav(){return <nav className="fixed bottom-0 left-0 right-0 z-40 mx-auto flex max-w-xl justify-around border-t bg-white py-2" dir="rtl">{items.map(([to,label,Icon])=><NavLink key={to} to={to} className={({isActive})=>`flex flex-col items-center text-xs ${isActive?'text-teal-700':'text-gray-400'}`}><Icon/><span>{label}</span></NavLink>)}</nav>}

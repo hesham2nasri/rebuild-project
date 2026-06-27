@@ -1,0 +1,2 @@
+import{Menu,ArrowRight}from'lucide-react';import{useNavigate}from'react-router-dom';
+export default function Header({title,back=false}:any){const nav=useNavigate();return <header className="sticky top-0 z-30 flex items-center justify-between bg-teal-700 px-6 py-4 text-white"><button onClick={()=>back?nav(-1):null}>{back?<ArrowRight/>:<span/>}</button><h1 className="text-2xl font-bold">{title}</h1><Menu/></header>}

@@ -1,0 +1,1 @@
+export default function Button({children,className='',...props}:any){return <button className={`w-full rounded-2xl bg-teal-700 px-5 py-4 text-lg font-bold text-white shadow-md disabled:opacity-60 ${className}`} {...props}>{children}</button>}

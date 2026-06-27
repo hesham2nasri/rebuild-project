@@ -1,0 +1,1 @@
+export default function Input({label,className='',...props}:any){return <label className="block"><span className="mb-1 block text-right text-sm text-gray-500">{label}</span><input className={`w-full rounded-2xl border border-gray-200 bg-white px-4 py-4 text-right outline-none focus:border-teal-700 ${className}`} {...props}/></label>}

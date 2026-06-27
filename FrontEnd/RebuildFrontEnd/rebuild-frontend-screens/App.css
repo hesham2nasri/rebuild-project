@@ -1,0 +1,15 @@
+@import "tailwindcss";
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  font-family: Arial, Tahoma, sans-serif;
+  background: #f6f7f7;
+}
+.safe-bottom {
+  padding-bottom: 84px;
+}
+.gradient-bg {
+  background: linear-gradient(160deg, #188cd8 0%, #1f7f3f 100%);
+}
